@@ -6,7 +6,8 @@
  |_| \_|_|\___|_|\_\ \____|_|   \__,_|_| |_|\__,_|_|
 ```
 
-**Data Scientist • Infrastructure Architect • Thermodynamics Whisperer**
+**Python & Data Expert · Pragmatic AI for Technical Teams**  
+*Chemical engineer → bioprocess modeler → ML engineer → applied AI. Still the same person who just wants the thing to work.*
 
 ---
 
@@ -14,7 +15,7 @@
 
 ```python
 # Core competencies organized by abstraction layer
-# (because everything is just functions and state machines, right?)
+# (because everything is just functions and state machines, or something like that right?)
 
 from foundations.chemical_engineering import (
     thermodynamics,      # ΔG = ΔH - TΔS
@@ -31,7 +32,7 @@ from data.intelligence import (
 )
 
 from data.modeling import (
-    catboost,            # gradient boosting done right
+    pandas, polars       # take your pick
     scikit_learn,        # the classics never die
     scipy,               # when you need the math to math
     feature_engineering, # 80% of the work, 100% of the value
@@ -62,7 +63,7 @@ from business import (
     strategy,            # translate tech → value
     forecasting,         # revenue models, Monte Carlo
     stakeholder_mgmt,    # the hardest distributed system
-    fundraising,         # helped close $10M+ rounds
+    fundraising,         # helped prep dataroom
 )
 
 # The meta-imports (how we build systems)
@@ -99,27 +100,27 @@ from engineering import (
 ╚════════════════════════════════════════════════════════════════════╝
 
     ┌─────────────────────────────────────────────────────────┐
-    │  ●●●●●●●●○○○○○○○○○○○○○○○○○○○○○○○○○○○○○○○  3:47 / 7:23  │
+    │  ●●●●●●●●○○○○○○○○○○○○○○○○○○○○○○○○○○○○○○○  3:47 / 7:23   │
     └─────────────────────────────────────────────────────────┘
 
-┌──────────────────────────────────────────────────────────────────┐
+┌───────────────────────────────────────────────────────────────────┐
 │                    PHASE I: Groove Catalysts                      │
 │                    [High Energy → Product: Movement]              │
-└──────────────────────────────────────────────────────────────────┘
+└───────────────────────────────────────────────────────────────────┘
 
-    ▶  01  Sly and the Family Stone        │ ███████████░ Funk
-           "There's a Riot Goin' On"       │ Entropy: MAX
+    ▶  01  Sly and the Family Stone         │ ███████████░ Funk
+           "There's a Riot Goin' On"        │ Entropy: MAX
 
-    ▶  02  D'Angelo and the Vanguard       │ ██████████░░ Neo-Soul
+    ▶  02  D'Angelo and the Vanguard        │ ██████████░░ Neo-Soul
            "Black Messiah"                  │ Depth: ∞
 
-    ▶  03  Janelle Monáe                   │ █████████░░░ Afrofuturism
+    ▶  03  Janelle Monáe                    │ █████████░░░ Afrofuturism
            "The ArchAndroid"                │ Innovation: ★★★★★
 
-┌──────────────────────────────────────────────────────────────────┐
+┌───────────────────────────────────────────────────────────────────┐
 │                 PHASE II: Frequency Modulators                    │
 │                 [Electronic → Analog Synthesis]                   │
-└──────────────────────────────────────────────────────────────────┘
+└───────────────────────────────────────────────────────────────────┘
 
     ▶  04  Kaytranada                      │ ████████░░░░ Electronic
            "99.9%"                          │ BPM: Variable
@@ -127,33 +128,33 @@ from engineering import (
     ▶  05  Talking Heads                   │ ██████████░░ Art Punk
            "Remain in Light"                │ Weirdness: ✓✓✓
 
-┌──────────────────────────────────────────────────────────────────┐
+┌───────────────────────────────────────────────────────────────────┐
 │              PHASE III: Sonic Alchemists                          │
 │              [Raw Elements → Transmutation]                       │
-└──────────────────────────────────────────────────────────────────┘
+└───────────────────────────────────────────────────────────────────┘
 
     ▶  06  Led Zeppelin                    │ ████████████ Rock
-           "Physical Graffiti"              │ Power: 🔥🔥🔥
+           "Physical Graffiti"             │ Power: 🔥🔥🔥
 
     ▶  07  Jon Batiste                     │ ███████████░ Jazz/Soul
-           "We Are"                         │ Joy: Abundant
+           "We Are"                        │ Joy: Abundant
 
-    ▶  08  Medeski Martin & Wood           │ █████████░░░ Jazz Fusion
-           "Combustication"                 │ Improv: ∞
-                                            │ (literally combustion!)
+    ▶  08  Medeski Martin & Wood           │ █████████░░░ Avant Jazz
+           "End of the World Party         │ Improv: ∞
+            (Just in Case)"                │ Flow: endless
 
-┌──────────────────────────────────────────────────────────────────┐
-│                                                                    │
-│   ∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿   │
-│  ∿     Chemical Equation:                                  ∿     │
-│   ∿∿   Groove + Soul + Innovation → Creative Catalyst   ∿∿       │
-│     ∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿       │
-│                                                                    │
-└──────────────────────────────────────────────────────────────────┘
+┌───────────────────────────────────────────────────────────────────┐
+│                                                                   │
+│     ∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿     │
+│     ∿   Chemical Equation:                                  ∿     │
+│     ∿   Groove + Soul + Innovation → Creative Catalyst      ∿     │
+│     ∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿∿     │
+│                                                                   │
+└───────────────────────────────────────────────────────────────────┘
 
          [■] Stop  [▶] Play  [⏭] Next  [🔀] Shuffle  [🔁] Loop
 
-              ♪ Curated for optimal thermodynamic vibes ♫
+              ♪ Curated for optimal Me vibes ♫
 ```
 
 ---
@@ -163,26 +164,26 @@ from engineering import (
 ```python
 links = {
     "linkedin": "https://linkedin.com/in/nicholas-grundl",
-    "website": "https://nicholasgrundl.com",
-    "email": "your.email@example.com",  # Add your email
-    # Add more as needed
+    "website": "https://insilicostrategy.com",
 }
 
 # Or reach out if you want to talk about:
 interests = [
-    "data infrastructure at scale",
-    "ML in biotech/climate tech",
-    "technoeconomic modeling",
-    "the thermodynamics of everything",
-    "why CatBoost > XGBoost (controversial take)",
     "how to make scientists love Python",
+    "technoeconomic models",                  # still my favorite spreadsheet-shaped problem
+    "fermentation, kinetics, and microbes",
+    "agent skills, MCP, and context engineering",
+    "local-first LLMs (privacy is a feature, not a footnote)",
+    "fixing sail boats, firing pottery, and other excuses to use my hands",
+    "the thermodynamics of everything",
 ]
 ```
 
 ---
 
 <p align="center">
-  <i>"Conservation of mass, conservation of energy, conservation of awesome."</i>
+  <i>"Science is more diverse in its terminology than in its principles"</i><br/>
+  - Amos Ron
 </p>
 
 <!--
