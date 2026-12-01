@@ -1,20 +1,20 @@
 ```
-  _   _ _      _      ____                     _ _
- | \ | (_) ___| | __ / ___|_ __ _   _ _ __   __| | |
- |  \| | |/ __| |/ /| |  _| '__| | | | '_ \ / _` | |
- | |\  | | (__|   < | |_| | |  | |_| | | | | (_| | |
- |_| \_|_|\___|_|\_\ \____|_|   \__,_|_| |_|\__,_|_|
+███╗   ██╗██╗ ██████╗██╗  ██╗     ██████╗ ██████╗ ██╗   ██╗███╗   ██╗██████╗ ██╗
+████╗  ██║██║██╔════╝██║ ██╔╝    ██╔════╝ ██╔══██╗██║   ██║████╗  ██║██╔══██╗██║
+██╔██╗ ██║██║██║     █████╔╝     ██║  ███╗██████╔╝██║   ██║██╔██╗ ██║██║  ██║██║
+██║╚██╗██║██║██║     ██╔═██╗     ██║   ██║██╔══██╗██║   ██║██║╚██╗██║██║  ██║██║
+██║ ╚████║██║╚██████╗██║  ██╗    ╚██████╔╝██║  ██║╚██████╔╝██║ ╚████║██████╔╝███████╗
+╚═╝  ╚═══╝╚═╝ ╚═════╝╚═╝  ╚═╝     ╚═════╝ ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝╚═════╝ ╚══════╝
 ```
+---
 
 <p>
-  <a href="https://insilicostrategy.com">
-    <img src="./lockup.svg" height="28" alt="InSilico Strategy" />
-  </a>
+  <a href="https://insilicostrategy.com"><img src="./lockup.svg" width="135" alt="In Silico Strategy" /></a>
   &nbsp;
-  <a href="https://linkedin.com/in/nicholas-grundl">
-    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=fff" height="28" alt="LinkedIn" />
-  </a>
+  <a href="https://linkedin.com/in/nicholas-grundl"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=fff" width="200" alt="LinkedIn" /></a>
 </p>
+
+---
 
 ```python
 # Reach out if you want to talk about:
@@ -102,5 +102,11 @@ interests = [
 
 ---
 
+<!--
+Collection of quotes for those who read the source:
+
 > *"Science is more diverse in its terminology than in its principles"*  
 > — Amos Ron
+
+
+-->
