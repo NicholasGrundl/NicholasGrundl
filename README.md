@@ -5,8 +5,16 @@
  | |\  | | (__|   < | |_| | |  | |_| | | | | (_| | |
  |_| \_|_|\___|_|\_\ \____|_|   \__,_|_| |_|\__,_|_|
 ```
-[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=fff)](https://linkedin.com/in/nicholas-grundl)
-[![insilicostrategy.com](https://img.shields.io/badge/🌐_insilicostrategy.com-1F2937?style=for-the-badge)](https://insilicostrategy.com)
+
+<p>
+  <a href="https://insilicostrategy.com">
+    <img src="./lockup.svg" height="28" alt="InSilico Strategy" />
+  </a>
+  &nbsp;
+  <a href="https://linkedin.com/in/nicholas-grundl">
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=fff" height="28" alt="LinkedIn" />
+  </a>
+</p>
 
 ```python
 # Reach out if you want to talk about:
