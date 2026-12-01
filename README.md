@@ -5,10 +5,26 @@
  | |\  | | (__|   < | |_| | |  | |_| | | | | (_| | |
  |_| \_|_|\___|_|\_\ \____|_|   \__,_|_| |_|\__,_|_|
 ```
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=fff)](https://linkedin.com/in/nicholas-grundl)
+[![insilicostrategy.com](https://img.shields.io/badge/🌐_insilicostrategy.com-1F2937?style=for-the-badge)](https://insilicostrategy.com)
+
+```python
+# Reach out if you want to talk about:
+interests = [
+    "how to make scientists love Python",
+    "technoeconomic models",                  # still my favorite spreadsheet-shaped problem
+    "fermentation, kinetics, and microbes",
+    "agent skills, MCP, and context engineering",
+    "local-first LLMs (privacy is a feature, not a footnote)",
+    "fixing sailboats, firing pottery, and other excuses to use my hands",
+    "the thermodynamics of everything",
+]
+```
+
+---
 
 <details>
-  
-<summary>🎵 The Queue</summary>
+<summary><strong>🎵 The Queue</strong> &nbsp;·&nbsp; <em>Now Playing: Funk &amp; Soul Equilibrium</em></summary>
 
 ```
 ╔════════════════════════════════════════════════════════════════════╗
@@ -39,10 +55,10 @@
 │                 [Electronic → Analog Synthesis]                   │
 └───────────────────────────────────────────────────────────────────┘
 
-    ▶  04  Kaytranada                      │ ████████░░░░ Electronic
+    ▶  04  Kaytranada                       │ ████████░░░░ Electronic
            "99.9%"                          │ BPM: Variable
 
-    ▶  05  Talking Heads                   │ ██████████░░ Art Punk
+    ▶  05  Talking Heads                    │ ██████████░░ Art Punk
            "Remain in Light"                │ Weirdness: ✓✓✓
 
 ┌───────────────────────────────────────────────────────────────────┐
@@ -50,15 +66,15 @@
 │              [Raw Elements → Transmutation]                       │
 └───────────────────────────────────────────────────────────────────┘
 
-    ▶  06  Led Zeppelin                    │ ████████████ Rock
-           "Physical Graffiti"             │ Power: 🔥🔥🔥
+    ▶  06  Led Zeppelin                     │ ████████████ Rock
+           "Physical Graffiti"              │ Power: 🔥🔥🔥
 
-    ▶  07  Jon Batiste                     │ ███████████░ Jazz/Soul
-           "We Are"                        │ Joy: Abundant
+    ▶  07  Jon Batiste                      │ ███████████░ Jazz/Soul
+           "We Are"                         │ Joy: Abundant
 
-    ▶  08  Medeski Martin & Wood           │ █████████░░░ Avant Jazz
-           "End of the World Party         │ Improv: ∞
-            (Just in Case)"                │ Flow: endless
+    ▶  08  Medeski Martin & Wood            │ █████████░░░ Avant Jazz
+           "End of the World Party          │ Improv: ∞
+            (Just in Case)"                 │ Flow: endless
 
 ┌───────────────────────────────────────────────────────────────────┐
 │                                                                   │
@@ -76,30 +92,7 @@
 
 </details>
 
-
 ---
 
-🔗 Connect
-
-[LinkedIn](https://linkedin.com/in/nicholas-grundl)
-
-[insilicostrategy.com](https://insilicostrategy.com)
-
-```python
-# Or reach out if you want to talk about:
-interests = [
-    "how to make scientists love Python",
-    "technoeconomic models",                  # still my favorite spreadsheet-shaped problem
-    "fermentation, kinetics, and microbes",
-    "agent skills, MCP, and context engineering",
-    "local-first LLMs (privacy is a feature, not a footnote)",
-    "fixing sail boats, firing pottery, and other excuses to use my hands",
-    "the thermodynamics of everything",
-]
-```
-
-
-<p align="center">
-  <i>"Science is more diverse in its terminology than in its principles"</i><br/>
-  - Amos Ron
-</p>
+> *"Science is more diverse in its terminology than in its principles"*  
+> — Amos Ron
